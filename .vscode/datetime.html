@@ -1,0 +1,84 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        :root {
+            --bg: #000000;
+            --panel: #2b2b2b;
+            --muted: #6b6b6b;
+        }
+
+        body {
+            background-color: var(--bg); 
+            font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+
+
+        }
+    </style>
+</head>
+<body class="text-white font-sans p-4">
+    <div class="text-center mb-6">
+        <h1 class="text-2xl tracking-widest">DATE AND TIME</h1>
+    </div>
+    <hr class="border-gray-600 my-4"/>
+    <div class="mb-6">
+        <p class="text-center text-muted" id = "date"></p>
+        <p class="text-center text-muted" id = "time"></p>
+        <p class="text-center text-muted" id = "checksensor"></p>
+          
+    </div>
+    <div class="mb-6">
+    <hr class="border-gray-600 my-4"/>
+    <!--CURINT DITE-->
+    <p class="text-center text-muted" id="currentdate"></p>
+    <p class="text-center text-muted" id="currenttime"></p>
+    <p class="font-bold" id="sensorcheker"></p>
+    </div>
+    
+    <div class="mt-8">
+        
+        <div class="flex items-center mt-2">
+            <button class="w-12 h-12 bg-white rounded-full mx-auto text-center text-red-700 font-bold">MORE</button>
+        </div>
+
+    </div>
+     <nav class="fixed bottom-4 left-1/2 transform -translate-x-1/2 w-[92%] max-w-xs rounded-2xl nav-pill shadow-lg px-3 py-2">
+      <div class="flex items-center justify-between">
+
+            <a class="flex-1 flex flex-col items-center gap-1 py-2 text-xs" href="#">
+                <svg xmlns="http://www.w3.org/2000/svg"class="h-6 w-6" fill="none" viewBox class="0 0 24 24" stroke="currentColor"stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5V19a1 1 0 001 1h5v-6h6v6h5a1 1 0 001-1v-8.5M8 3h8v6H8V3z"/>
+                </svg>
+                <span class="text-[10px]">DASHBOARD</span>
+            </a>
+            
+            <a class="flex-1 flex flex-col items-center gap-1 py-2 text-xs" href="#">
+                <svg xmlns="http://www.w3.org/2000/svg"class="h-6 w-6" fill="none" viewBox class="0 0 24 24" stroke="currentColor"stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422A12.042 12.042 0 0118 21.5H6a12.042 12.042 0 01-.16-10.922L12 14z"/>
+                </svg>
+                <span class="text-[10px]">SENSOR</span>
+
+
+            </a>
+            <a class="flex-1 flex flex-col items-center gap-1 py-2 text-xs" href="#">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6 6 0 10-12 0v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+          </svg>
+          <span class="text-[10px]">NOTIFICATION</span>
+        </a>
+    <a class="flex-1 flex flex-col items-center gap-1 py-2 text-xs" href="#">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317a9.956 9.956 0 013.35 0L14 7l1.325-2.683a9.956 9.956 0 013.35 0L18 7l1.325 2.683a9.956 9.956 0 010 3.634L18 15l1.325 2.683a9.956 9.956 0 01-3.35 0L14 17l-1.325 2.683a9.956 9.956 0 01-3.35 0L10 17l-1.325 2.683a9.956 9.956 0 01-3.35 0L6 15l-1.325-2.683a9.956 9.956 0 010-3.634L6 7 4.675 4.317a9.956 9.956 0 013.35 0L10 7l.325-2.683z" />
+          </svg>
+          <span class="text-[10px]">SETTINGS</span>
+        </a>
+        </div>
+
+    </nav>
+</body>
+</html>
